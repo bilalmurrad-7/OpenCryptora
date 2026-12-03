@@ -1,0 +1,17 @@
+CRYPTORA 6.1 - SO STARTEN SIE ES
+
+1) ZUERST: 01_SETUP_CRYPTORA.bat ausfuehren.
+   - Sprache aus der Liste auswaehlen.
+   - Das Setup erstellt eine eigene .venv, installiert Laufzeit-/Build-Abhaengigkeiten und baut Cryptora.exe sowie CryptoraParser\CryptoraParser.exe (onedir-Parser).
+   - Das kann mehrere Minuten dauern. Das Terminalfenster offen lassen.
+   - Erst schliessen, wenn "Setup abgeschlossen" angezeigt wird.
+
+2) DANACH: 02_START_CRYPTORA.bat ausfuehren.
+   - Beim ersten Start erscheint die Datenprofil-Auswahl:
+     A) Komplett neu einrichten: neuer leerer Tresor, neues Passwort und neuer Generalschluessel.
+     B) Aelteres Profil uebernehmen: verschluesselter Tresor wird kopiert; das Quellprofil bleibt unangetastet.
+     C) Verschluesselte Sicherung wiederherstellen: Backup-Passwort und danach bisheriges Tresor-Passwort verwenden.
+   - Es wird nichts automatisch aus aelteren Versionen uebernommen oder geloescht.
+
+Der bestehende lokale Datenpfad bleibt auch nach dem Update auf 6.1 %LOCALAPPDATA%\Cryptora\V6.0\vault.
+Aeltere Versionen bleiben bis zu einer ausdruecklichen Deinstallation oder manuellen Entfernung erhalten.

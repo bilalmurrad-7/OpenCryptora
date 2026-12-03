@@ -1,0 +1,18 @@
+# Cryptora 6.1 runtime dependency lock.
+# Exact pins include audit fixes; cross-platform wheel hashes / pip --require-hashes remain a release gate.
+cryptography==46.0.5
+argon2-cffi==25.1.0
+argon2-cffi-bindings==25.1.0
+cffi==2.0.0
+pycparser==2.23
+tkinterdnd2==0.4.2
+Pillow==12.3.0
+pypdfium2==5.15.2
+python-docx==1.2.0
+lxml==6.2.1
+typing_extensions==4.15.0
+openpyxl==3.1.5
+et_xmlfile==2.0.0
+python-pptx==1.0.2
+XlsxWriter==3.2.9
+Pygments==2.20.0
